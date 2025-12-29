@@ -1,0 +1,5 @@
+com\practical\Student_crud\StudentTester.class
+com\practical\Student_crud\Student.class
+com\practical\Student_crud\StudentController.class
+com\practical\Student_crud\StudentRepository.class
+com\practical\Student_crud\StudentCrudApplication.class

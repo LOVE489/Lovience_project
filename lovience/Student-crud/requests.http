@@ -1,0 +1,22 @@
+### 1. Add a new Student (POST)
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Rahul Sharma",
+  "course": "B.Tech CSE"
+}
+
+### 2. Add another Student (POST)
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "id": 2,
+  "name": "Priya Verma",
+  "course": "B.Tech IT"
+}
+
+### 3. Get all students (GET)
+GET http://localhost:8080/students
